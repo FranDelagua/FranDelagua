@@ -10,3 +10,5 @@ Currently working on **RolForge**, a D&D character management platform with 5eto
 Java · Python · PHP · JavaScript · C# · MySQL
 
 📌 Currently looking for software development internships.
+
+[![ViewSkill GitHub Score](https://viewskill.com/api/badge/frandelagua)](https://viewskill.com/dev/frandelagua?utm_source=badge&utm_medium=readme)
